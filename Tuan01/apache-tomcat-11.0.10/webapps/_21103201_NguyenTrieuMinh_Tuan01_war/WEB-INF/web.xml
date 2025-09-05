@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>21103201_NguyenTrieuMinh_Tuan01</display-name>
+
+    <!-- Context Parameters for Bai 4 -->
+    <context-param>
+        <param-name>database-url</param-name>
+        <param-value>jdbc:mysql://localhost:3306/student_db</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>app-name</param-name>
+        <param-value>Student Management System</param-value>
+    </context-param>
+
+    <!-- Servlet for Bai 4 with init-param -->
+    <servlet>
+        <servlet-name>ConfigServlet</servlet-name>
+        <servlet-class>iuh.fit._21103201_nguyentrieuminh_tuan01.bai4.ConfigServlet</servlet-class>
+        <init-param>
+            <param-name>admin-email</param-name>
+            <param-value>admin@iuh.edu.vn</param-value>
+        </init-param>
+        <init-param>
+            <param-name>max-users</param-name>
+            <param-value>100</param-value>
+        </init-param>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ConfigServlet</servlet-name>
+        <url-pattern>/config</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>

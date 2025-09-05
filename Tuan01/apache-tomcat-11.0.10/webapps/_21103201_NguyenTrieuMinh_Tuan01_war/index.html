@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuần 01 - Jakarta Servlet Labs</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .labs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .lab-card {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 25px;
+            border-left: 5px solid #007bff;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .lab-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .lab-card h3 {
+            color: #2c3e50;
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        .lab-card p {
+            color: #6c757d;
+            line-height: 1.6;
+        }
+
+        .lab-links {
+            margin-top: 15px;
+        }
+
+        .lab-links a {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 5px 5px 5px 0;
+            font-size: 0.9em;
+            transition: background-color 0.3s ease;
+        }
+
+        .lab-links a:hover {
+            background-color: #0056b3;
+        }
+
+        .lab-links a.secondary {
+            background-color: #6c757d;
+        }
+
+        .lab-links a.secondary:hover {
+            background-color: #545b62;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .status.completed {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #6c757d;
+            border-top: 1px solid #dee2e6;
+        }
+
+        .info-section {
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 20px 30px;
+        }
+
+        .info-section h4 {
+            margin-top: 0;
+            color: #0066cc;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .lab-card {
+            opacity: 0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🚀 Jakarta Servlet Labs</h1>
+        <p>Tuần 01 - Lập Trình Web Nâng Cao</p>
+        <p><strong>21103201 - Nguyen Trieu Minh</strong></p>
+    </div>
+
+    <div class="info-section">
+        <h4>📋 Thông Tin Bài Tập</h4>
+        <p><strong>Môn học:</strong> Lập Trình Web Nâng Cao (Java)</p>
+        <p><strong>Tuần:</strong> 01</p>
+        <p><strong>Nội dung:</strong> Application Model - Web Application Architecture & Jakarta Servlets</p>
+        <p><strong>Server:</strong> Apache Tomcat 10 (Port: 8080)</p>
+    </div>
+
+    <div class="labs-grid">
+        <!-- Hello Servlet Demo -->
+        <div class="lab-card">
+            <h3>👋 Hello Servlet Demo</h3>
+            <span class="status completed">Ready</span>
+            <p>
+                Basic Jakarta Servlet example với doGet() method.
+                Servlet đầu tiên hiển thị "Hello World!" message.
+            </p>
+            <div class="lab-links">
+                <a href="hello-servlet">🔗 Hello Servlet</a>
+                <a href="#" onclick="alert('HelloServlet được map với URL: /hello-servlet')" class="secondary">ℹ️ Info</a>
+            </div>
+        </div>
+
+        <!-- Bài 1 -->
+        <div class="lab-card">
+            <h3>📦 Bài 1: Cài đặt Tomcat Server</h3>
+            <span class="status completed">Completed</span>
+            <p>
+                Cài đặt và cấu hình Apache Tomcat 10 server.
+                Hiểu về HTTP Status Code và cấu trúc project Java EE.
+            </p>
+            <div class="lab-links">
+                <a href="#" onclick="alert('Server đã được cài đặt và chạy!')">✅ Server Status</a>
+                <a href="registration-form.html" class="secondary">📋 Registration Form</a>
+            </div>
+        </div>
+
+        <!-- Bài 2 -->
+        <div class="lab-card">
+            <h3>🌐 Bài 2: Servlet Response HTML</h3>
+            <span class="status completed">Completed</span>
+            <p>
+                Jakarta Servlet với doGet() trả về response dạng text/html.
+                Hiển thị thông tin request và server.
+            </p>
+            <div class="lab-links">
+                <a href="bai2">🔗 Demo Bài 2</a>
+            </div>
+        </div>
+
+        <!-- Bài 3 -->
+        <div class="lab-card">
+            <h3>📄 Bài 3: Servlet Response JSON</h3>
+            <span class="status completed">Completed</span>
+            <p>
+                Jakarta Servlet với doGet() trả về response dạng application/json.
+                Sử dụng Jackson library để convert Object sang JSON.
+            </p>
+            <div class="lab-links">
+                <a href="bai3?action=users">👥 Danh sách Users</a>
+                <a href="bai3?action=user&id=1" class="secondary">👤 User Detail</a>
+                <a href="bai3?action=info" class="secondary">ℹ️ Servlet Info</a>
+            </div>
+        </div>
+
+        <!-- Bài 4 -->
+        <div class="lab-card">
+            <h3>⚙️ Bài 4: Init & Context Parameters</h3>
+            <span class="status completed">Completed</span>
+            <p>
+                Sử dụng init-param và context-param trong web.xml.
+                Cấu hình tham số cho servlet và ứng dụng.
+            </p>
+            <div class="lab-links">
+                <a href="config">🔧 View Config</a>
+                <a href="#" onclick="postConfig()" class="secondary">📡 POST Config</a>
+            </div>
+        </div>
+
+        <!-- Bài 5 -->
+        <div class="lab-card">
+            <h3>📝 Bài 5: Form Registration</h3>
+            <span class="status completed">Completed</span>
+            <p>
+                Form đăng ký với các thành phần HTML: TextBox, CheckBox, ComboBox, TextArea.
+                So sánh GET vs POST method.
+            </p>
+            <div class="lab-links">
+                <a href="registration-form.html">📋 Registration Form</a>
+                <a href="registration?name=Demo&email=demo@test.com&password=123456" class="secondary">🔍 Demo GET</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 - Bài Tập Tuần 01 - Jakarta Servlet</p>
+        <p>21103201 - Nguyen Trieu Minh - IUH</p>
+    </div>
+</div>
+
+<script>
+    function postConfig() {
+        fetch('config', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            },
+        })
+            .then(response => response.json())
+            .then(data => {
+                alert('POST Response:\n' + JSON.stringify(data, null, 2));
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('Error occurred during POST request');
+            });
+    }
+
+    // Add some interactive effects
+    document.addEventListener('DOMContentLoaded', function() {
+        const cards = document.querySelectorAll('.lab-card');
+
+        cards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+            card.style.animation = 'fadeInUp 0.6s ease forwards';
+        });
+    });
+</script>
+</body>
+</html>
